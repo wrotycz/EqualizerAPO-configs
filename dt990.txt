@@ -1,0 +1,32 @@
+Filter Settings file
+
+Preamp: -5,0 dB
+
+Room EQ V5,01
+Dated: 02.12.2026
+
+Notes: Based on https://www.dropbox.com/scl/fi/q7jvzymphpiu40l3byuu0/Beyerdynamic-DT990-fresh-earpads.pdf
+
+Equaliser: Generic
+No measurement
+Filter  1: ON  PK       Fc     60,0 Hz   Gain -4,9 dB  Q 0,5  BW Oct 2,54
+Filter  2: ON  LS       Fc     105 Hz    Gain  7,5 dB  Q 0,71 BW Oct 1,89
+Filter  3: ON  PK       Fc     190 Hz    Gain -4,1 dB  Q 0,5  BW Oct 2,54
+Filter  4: ON  PK       Fc     350 Hz    Gain  1,4 dB  Q 1,7  BW Oct 0,84
+Filter  5: ON  PK       Fc     660 Hz    Gain  1,7 dB  Q 1,5  BW Oct 0,94
+Filter  6: ON  PK       Fc     1100 Hz   Gain -1,5 dB  Q 2,0  BW Oct 0,71
+Filter  7: ON  HS       Fc     2500 Hz   Gain -1,5 dB  Q 0,4  BW Oct 3,02
+Filter  8: ON  PK       Fc     3400 Hz   Gain -1,5 dB  Q 2,0  BW Oct 0,71
+Filter  9: ON  PK       Fc     6050 Hz   Gain -5,2 dB  Q 4,0  BW Oct 0,36
+Filter 10: ON  HS       Fc     8000 Hz   Gain -4,0 dB  Q 1,0  BW Oct 1,39
+Filter 11: ON  None
+Filter 12: ON  None
+Filter 13: ON  None 
+Filter 14: ON  None 
+Filter 15: ON  None   
+Filter 16: ON  None   
+Filter 17: ON  None   
+Filter 18: ON  None   
+Filter 19: ON  None   
+Filter 20: ON  None   
+

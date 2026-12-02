@@ -1,0 +1,32 @@
+Filter Settings file
+
+Preamp: -5,0 dB
+
+Room EQ V5,01
+Dated: 02.12.2026
+
+Notes: Koss Porta Pro, based on https://www.dropbox.com/scl/fi/4w574dgee0on6s23u3x5q/Koss-Porta-Pro.pdf
+
+Equaliser: Generic
+No measurement
+Filter  1: ON  PK       Fc       80 Hz   Gain  -5,3 dB   Q 0,7  BW Oct 1,92
+Filter  2: ON  LS       Fc      105 Hz   Gain   7,5 dB   Q 0,71 BW Oct 1,89
+Filter  3: ON  PK       Fc      195 Hz   Gain  -4,1 dB   Q 0,7  BW Oct 1,92
+Filter  4: ON  PK       Fc     2050 Hz   Gain  -1,6 dB   Q 1,1  BW Oct 1,27
+Filter  5: ON  HS       Fc     3000 Hz   Gain   5,2 dB   Q 0,35 BW Oct 3,33 
+Filter  6: ON  PK       Fc     4800 Hz   Gain   4,5 dB   Q 1,4  BW Oct 1,01
+Filter  7: ON  PK       Fc     5350 Hz   Gain -11,0 dB   Q 4,0  BW Oct 0,36
+Filter  8: ON  PK       Fc     9700 Hz   Gain  -6,0 dB   Q 7,0  BW Oct 0,21
+Filter  9: ON  HS       Fc    10000 Hz   Gain  -1,0 dB   Q 0,71 BW Oct 1,89
+Filter 10: ON  None
+Filter 11: ON  None
+Filter 12: ON  None
+Filter 13: ON  None 
+Filter 14: ON  None 
+Filter 15: ON  None   
+Filter 16: ON  None   
+Filter 17: ON  None   
+Filter 18: ON  None   
+Filter 19: ON  None   
+Filter 20: ON  None   
+
